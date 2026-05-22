@@ -1,0 +1,15 @@
+<div align="center">
+
+# Digital Art Gallery
+
+## Trending Collections on OpenSea
+
+| Collection Name                       | Image                                                                                     | Description                       | OpenSea Link                                                                                          |
+|---------------------------------------|-------------------------------------------------------------------------------------------|-----------------------------------|--------------------------------------------------------------------------------------------------------|
+| **<details><summary>0x364671d2cbc0a...</summary>0x364671d2cbc0a7d02e6e8fbfd6ba3e235d21536e</details>** | ![Image](https://i2.seadn.io/optimism/0xf2bc31a6b37c6b4ab676fb38aa5a5960847d1b6a/e7569628e409429926c9300e776192/63e7569628e409429926c9300e776192.png?w=200&auto=format) |  | <details><summary>Link</summary>[0x364671d2cbc0a7d02e6e8fbfd6ba3e235d21536e](https://opensea.io/collection/0x364671d2cbc0a7d02e6e8fbfd6ba3e235d21536e)</details> |
+| **<details><summary>0x89f5385bcd750...</summary>0x89f5385bcd750bb724026cad8003dacb737c08a5</details>** | ![Image](https://i2.seadn.io/optimism/0xf2bc31a6b37c6b4ab676fb38aa5a5960847d1b6a/e7569628e409429926c9300e776192/63e7569628e409429926c9300e776192.png?w=200&auto=format) |  | <details><summary>Link</summary>[0x89f5385bcd750bb724026cad8003dacb737c08a5](https://opensea.io/collection/0x89f5385bcd750bb724026cad8003dacb737c08a5)</details> |
+| **<details><summary>0xc431d523732f3...</summary>0xc431d523732f36789d38c31ab2f54ea7c833570c</details>** | ![Image](https://i2.seadn.io/optimism/0xf2bc31a6b37c6b4ab676fb38aa5a5960847d1b6a/e7569628e409429926c9300e776192/63e7569628e409429926c9300e776192.png?w=200&auto=format) |  | <details><summary>Link</summary>[0xc431d523732f36789d38c31ab2f54ea7c833570c](https://opensea.io/collection/0xc431d523732f36789d38c31ab2f54ea7c833570c)</details> |
+| **<details><summary>0x23a7318647798...</summary>0x23a7318647798bb670e8f6de921ac54e1e3aeb99</details>** | ![Image](https://i2.seadn.io/optimism/0xf2bc31a6b37c6b4ab676fb38aa5a5960847d1b6a/e7569628e409429926c9300e776192/63e7569628e409429926c9300e776192.png?w=200&auto=format) |  | <details><summary>Link</summary>[0x23a7318647798bb670e8f6de921ac54e1e3aeb99](https://opensea.io/collection/0x23a7318647798bb670e8f6de921ac54e1e3aeb99)</details> |
+| **<details><summary>0x6c1c582362c59...</summary>0x6c1c582362c59b154c5d1ddb82945a34d81be277</details>** | ![Image](https://i2.seadn.io/optimism/0xf2bc31a6b37c6b4ab676fb38aa5a5960847d1b6a/e7569628e409429926c9300e776192/63e7569628e409429926c9300e776192.png?w=200&auto=format) |  | <details><summary>Link</summary>[0x6c1c582362c59b154c5d1ddb82945a34d81be277](https://opensea.io/collection/0x6c1c582362c59b154c5d1ddb82945a34d81be277)</details> |
+
+</div>
